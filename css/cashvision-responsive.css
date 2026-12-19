@@ -1,0 +1,114 @@
+/* CashVision Responsive Polish — HP & Laptop */
+:root {
+  --cv-radius-card: 16px;
+}
+
+/* Mencegah scroll horizontal liar di HP */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.app-main,
+.app-content,
+.container-fluid {
+  max-width: 100%;
+}
+
+/* Kartu & tombol lebih nyaman disentuh */
+.card {
+  border-radius: var(--cv-radius-card);
+}
+
+.btn {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Wrapper grafik agar proporsional di HP & laptop */
+.cv-chart-box {
+  position: relative;
+  width: 100%;
+  height: 280px;
+}
+
+.cv-chart-box--donut {
+  height: 260px;
+}
+
+/* Tabel responsif di layar sentuh */
+.table-responsive {
+  -webkit-overflow-scrolling: touch;
+}
+
+.table th,
+.table td {
+  white-space: nowrap;
+}
+
+/* Penyesuaian khusus HP / Tablet kecil */
+@media (max-width: 767.98px) {
+  .app-content-header {
+    padding-top: 0.9rem;
+    padding-bottom: 0.6rem;
+  }
+
+  .app-content-header h3 {
+    font-size: 1.25rem;
+  }
+
+  .card-body {
+    padding: 0.95rem;
+  }
+
+  .cv-chart-box {
+    height: 220px;
+  }
+
+  .cv-chart-box--donut {
+    height: 230px;
+  }
+
+  /* Tombol aksi cepat rapi & mudah ditekan jempol */
+  .cv-action-bar {
+    width: 100%;
+  }
+
+  .cv-action-bar .btn-group {
+    width: 100%;
+  }
+
+  .cv-action-bar .btn-group .btn {
+    flex: 1 1 50%;
+  }
+
+  .cv-action-bar > .btn {
+    flex: 1 1 calc(50% - 0.25rem);
+  }
+
+  /* Ukuran angka ringkasan tidak kebesaran di HP */
+  .cv-kpi-value {
+    font-size: 1.15rem !important;
+    word-break: break-word;
+  }
+
+  /* Modal lebih lega di HP */
+  .modal-dialog.modal-sm {
+    margin: 0.75rem;
+    max-width: calc(100% - 1.5rem);
+  }
+}
+
+/* Penyesuaian laptop / desktop lebar */
+@media (min-width: 992px) {
+  .cv-chart-box {
+    height: 300px;
+  }
+
+  .cv-chart-box--donut {
+    height: 290px;
+  }
+}
